@@ -1,6 +1,6 @@
 # Cadence — product landing page
 
-**Live:** https://cadence-landing-pi.vercel.app
+**Live:** https://cadence-landing-six.vercel.app · **MIT** · the prompt that built it is in [`PROMPT-PACK.md`](PROMPT-PACK.md)
 
 A single-page marketing site for a fictional developer tool: release
 orchestration for engineering teams. This is the pattern for a product that has
@@ -75,6 +75,29 @@ becomes a scrollable row when motion is reduced, instead of freezing mid-travel.
 - **No CMS.** All copy lives in `lib/content.ts`, so every claim on the page is
   reviewable in one file.
 
+## The prompt that built it
+
+[`PROMPT-PACK.md`](PROMPT-PACK.md) is the whole thing: the build prompt, the
+design-token block, the section-by-section prompts in the order they were run,
+and — the part worth reading — the four ways a model gets this brief wrong, with
+the prompt that fixed each. Colour used as decoration until the accent meant
+nothing; six feature diagrams that all collapsed into the same bar chart; a
+pricing toggle that rendered `$NaN/yr` for the enterprise tier; and the generic
+SaaS voice that has to be argued out sentence by sentence.
+
+Free, like the rest of this repository. If it saves you an afternoon, that is
+the point.
+
+## The other four
+
+Same approach, four other briefs — a college, a precision manufacturer, a paint
+store, and a working freight application with three user roles and a database.
+Source licences are $29, prompt packs are $9, and each one is live to click
+before you decide:
+
+**[plinth-lovat.vercel.app](https://plinth-lovat.vercel.app)**
+
 ## Licence
 
-Fictional product, written as a portfolio reference. Use the code freely.
+MIT. Use it, ship it, sell what you build with it. No attribution required —
+though a link back is always welcome.
