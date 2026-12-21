@@ -88,6 +88,14 @@ SaaS voice that has to be argued out sentence by sentence.
 Free, like the rest of this repository. If it saves you an afternoon, that is
 the point.
 
+## Get in touch
+
+- **A question about this code, or a bug** — open an issue on this repository.
+- **The other four builds, a custom brief, or anything commercial** —
+  **chimeddorj@naver.com**. Replies within a day.
+- Buying one of the paid builds goes through the shop below; if you would
+  rather pay another way, or want all four, email and we will sort it out.
+
 ## The other four
 
 Same approach, four other briefs — a college, a precision manufacturer, a paint
